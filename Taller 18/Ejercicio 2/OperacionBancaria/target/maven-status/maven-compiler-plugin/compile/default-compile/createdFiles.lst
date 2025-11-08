@@ -1,0 +1,7 @@
+com\mycompany\operacionbancaria\OperacionBancaria.class
+com\mycompany\operacionbancaria\CajeroAutomatico.class
+com\mycompany\operacionbancaria\Main.class
+com\mycompany\operacionbancaria\pagodeFacturas.class
+com\mycompany\operacionbancaria\Retiros.class
+com\mycompany\operacionbancaria\Transferencias.class
+com\mycompany\operacionbancaria\PagoEnLiena.class
