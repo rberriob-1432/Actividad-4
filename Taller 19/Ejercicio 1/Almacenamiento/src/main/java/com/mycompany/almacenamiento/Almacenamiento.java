@@ -4,7 +4,3 @@ public interface Almacenamiento {
   public void recuperarArchivo(String nombre);
 }
 
-    //public static void main(String[] args) {
-       // System.out.println("Hello World!");
-    //}
-
