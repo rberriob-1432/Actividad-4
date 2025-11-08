@@ -8,6 +8,6 @@ public String getNombre(){
 }
 @Override
 public void Limpiar(){
-    System.out.println("Hola soy "+getNombre()+" y soy tecnico y puedo limpiar");
+    System.out.println("Hola soy "+getNombre()+" y soy conserje y puedo limpiar");
 }
     }
